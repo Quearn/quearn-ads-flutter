@@ -1,0 +1,32 @@
+name: quearn_ads
+description: Show Quearn network ads in Flutter apps and games on Android, iPhone and the web. Banner, native, interstitial and rewarded ads.
+version: 1.0.0
+homepage: https://quearn.com/advertise/publishers/integrations/flutter/
+repository: https://github.com/Quearn/quearn-ads-flutter
+issue_tracker: https://github.com/Quearn/quearn-ads-flutter/issues
+topics:
+  - ads
+  - advertising
+  - monetization
+  - banner
+  - rewarded-ads
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+  flutter: ">=3.22.0"
+
+platforms:
+  android:
+  ios:
+  web:
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.0
+  video_player: ^2.8.0
+  package_info_plus: ">=8.0.0 <11.0.0"
+  url_launcher: ^6.2.0
+
+dev_dependencies:
+  flutter_lints: ^4.0.0

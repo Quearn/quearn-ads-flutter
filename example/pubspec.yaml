@@ -1,0 +1,16 @@
+name: quearn_ads_example
+description: A minimal app that shows every kind of Quearn ad.
+publish_to: none
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  quearn_ads:
+    path: ../
+
+flutter:
+  uses-material-design: true
